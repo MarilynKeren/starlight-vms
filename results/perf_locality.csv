@@ -1,0 +1,16 @@
+trace,algorithm,frames,page_faults,tlb_hits,tlb_hit_rate,swap_ins,swap_outs,total_accesses
+locality,FIFO,2,298,1702,0.851,298,127,2000
+locality,FIFO,3,296,1702,0.851,296,123,2000
+locality,FIFO,4,280,1702,0.851,280,125,2000
+locality,FIFO,5,262,1702,0.851,262,107,2000
+locality,FIFO,6,231,1702,0.851,231,106,2000
+locality,LRU,2,298,1702,0.851,298,117,2000
+locality,LRU,3,284,1702,0.851,284,108,2000
+locality,LRU,4,268,1702,0.851,268,90,2000
+locality,LRU,5,257,1702,0.851,257,89,2000
+locality,LRU,6,259,1702,0.851,259,70,2000
+locality,OPT,2,288,1702,0.851,288,103,2000
+locality,OPT,3,280,1702,0.851,280,97,2000
+locality,OPT,4,275,1702,0.851,275,83,2000
+locality,OPT,5,264,1702,0.851,264,65,2000
+locality,OPT,6,234,1702,0.851,234,52,2000
