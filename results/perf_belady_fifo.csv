@@ -1,0 +1,6 @@
+trace,algorithm,frames,page_faults,tlb_hits,tlb_hit_rate,swap_ins,swap_outs,total_accesses
+belady,FIFO,2,12,0,0,0,0,12
+belady,FIFO,3,9,0,0,0,0,12
+belady,FIFO,4,10,0,0,0,0,12
+belady,FIFO,5,5,0,0,0,0,12
+belady,FIFO,6,5,0,0,0,0,12
